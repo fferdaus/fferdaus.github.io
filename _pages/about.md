@@ -61,6 +61,7 @@ I have published numerous scientific articles, including journal articles, confe
 <br> [Poster – Rayhan](https://lamar0-my.sharepoint.com/:b:/g/personal/fferdaus_lamar_edu/IQDJAmfeKdWtRoJOF0tiFMUCAV5S6lzGjz5sl6GAh_drQu0?e=ODjbzc) \| [Poster – Taher](https://lamar0-my.sharepoint.com/:b:/g/personal/fferdaus_lamar_edu/IQDaqvUznGsSSbnXCy_U9GppAXAiHoaEPJ6QIkLvs-92vq0?e=bWgcDz)
 --> 
 ## News
+- [Nov 2026] Selected as the **DOE SRP Fellow** and will collaborate with Dr. [Talita Perciano](https://profiles.lbl.gov/22286-talita-perciano-costa-leite) at Lawrence Berkeley National Laboratory during Summer 2027.
 - [Nov 2026] Our paper, **Horizon-Adaptive Residual Learning for Multi-Horizon Phycocyanin Forecasting**, has been accepted at [IEEE SSCI27](https://attend.ieee.org/ssci-2027/) — marking our lab's first collaboration with [ODU](https://www.odu.edu/)!
 - [Oct 2026] Will **mentor** three Ph.D. students at [SC26](https://sc26.supercomputing.org/students/mentor-protege-matching/).
 - [Aug 2026] Our poster, **Power Side-Channel Recovery of Neural Network Architectures on AI Accelerators**, has been accepted for presentation at the [International Conference for High Performance Computing, Networking, Storage, and Analysis (SC26)](https://sc26.supercomputing.org/).
