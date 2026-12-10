@@ -16,7 +16,9 @@ redirect_from:
 
 * **<span style="color:darkblue">Lamar University, Beaumont, TX, USA</span>**  
   * Assistant Professor (August 2025 – December 2026) in the Department of Electrical and Computer Engineering
+  * **Specialization**: Quantum Computing, Agentic AI Security, Energy Efficient HPC, Precision Agriculture, AI/HPC.
   * Conducting research in secure, energy-efficient high-performance computing, quantum computing, AI applications in agriculture, green energy, and related areas.
+  * Collaborated with scientists and faculties from Oak Ridge National Lab, Pacific Northwest National Lab, Lawrence Berkeley National Lab, Electric Reliability Council of Texas, TAMU AgriLife Research & Extension Center, Texas A&M University, Auburn University, University of Texas at Arlington, Old Dominion University, Texas A&M University–Kingsville, East Texas A&M University, University of Akron, University of Tennessee at Chattanooga, etc.
 
 * **<span style="color:darkblue">Argonne National Laboratory, Lemont, IL, USA (Remote)</span>**  
   * Postdoctoral Researcher (February 2023 – August 2025) in the Mathematics and Computer Science (MCS) Division
