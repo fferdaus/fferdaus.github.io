@@ -91,13 +91,13 @@ redirect_from:
  - **Collaborators/Teammates**
    * Argonne National Laboratory: Murali Emani, Venkatram Vishwanath, Xingfu Wu, Krishna Teja Chitty-Venkata, Siddhisanket Raskar, Bharat Kale, Aditya Tanikanti, Ken Raffenetti, Wilkie Olin-Ammentorp
    * University of Alabama in Huntsville: Aubrey Beal (UAH), B. M. S. Bahar Talukder (Apple), Md Imtiaz Rashid (Texas Instruments), Md Kawser Bepary (Caspia Technologies), Sadman Sakib (Solidigm)
-   * University of New Hampshire: Jean L. Kubwimana (BAE Systems), Omid M. Kandelusy (PassiveLogic)
-   * External:  Mohammad Atiqul Islam (UTA), Effat Farhana (Auburn), Evangelos Miliordos (Auburn), M Al Mamun (PNNL), Sharmin Afrose (ORNL), Yubin Yang (TAMU AgriLife Research & Extension Center), Nazmul Kabir Sikder (ODU), Mohammad GhasemiGol (ODU), Kuan-Hao Huang (TAMU), Avdesh Mishra (TAMUK), Tarek Mahmud (TAMUK), Mehdi Sadi (Auburn), Zhiling Lan (UIC), Sanjif Shanmugavelu (Groq), Sylvia Howland (Cerebras), Md. Saifur Rahman (BUET), Shahnewaz Sakib (UTC), Anindya Bijoy Das (UA), Anwarul Islam Sifat (ERCOT)
+   * University of New Hampshire: [Jean L. Kubwimana](linkedin.com/in/jeanlambertkubwimana) (BAE Systems), [Omid M. Kandelusy](https://scholar.google.com/citations?user=2hPGUPgAAAAJ&hl=en) (PassiveLogic)
+   * External:  [Mohammad Atiqul Islam](https://www.uta.edu/academics/faculty/profile?user=mislam) (UTA), [Effat Farhana](https://eng.auburn.edu/directory/ezf0057) (Auburn), [Evangelos Miliordos](https://cosam.auburn.edu/directory/profile.php?id=ezm0048) (Auburn), [M Al Mamun](linkedin.com/in/m-al-mamun-a252111b1) (PNNL), [Sharmin Afrose](https://www.ornl.gov/staff/sharmin-afrose/) (ORNL), [Yubin Yang](https://soilcrop.tamu.edu/people/yang-yubin/) (TAMU AgriLife Research & Extension Center), [Nazmul Kabir Sikder](https://www.odu.edu/directory/md-nazmul-kabir-sikder) (ODU), [Mohammad GhasemiGol](https://www.odu.edu/directory/mohammad-ghasemigol) (ODU), [Kuan-Hao Huang](https://engineering.tamu.edu/cse/profiles/huang-kuan-hao.html) (TAMU), [Avdesh Mishra](https://www.tamuk.edu/engineering/departments/eecs/faculty-and-staff/Avdesh-Mishra.html) (TAMUK), [Tarek Mahmud](linkedin.com/in/tarek-salah-uddin-mahmud-554a1a137) (TAMUK), [Mehdi Sadi](https://eng.auburn.edu/directory/mzs0190) (Auburn), [Zhiling Lan](https://cs.uic.edu/profiles/lan-zhiling/) (UIC), [Sanjif Shanmugavelu](https://www.linkedin.com/in/sanjif-shan-665353161/) (Groq), [Sylvia Howland](https://www.linkedin.com/in/sylvia-howland-ml/) (Cerebras), Md. Saifur Rahman (BUET), [Shahnewaz Sakib](https://www.linkedin.com/in/shahnewaz-karim-sakib/) (UTC), [Anindya Bijoy Das](https://www.linkedin.com/in/anindya-bijoy-das-a95472157/) (UA), [Anwarul Islam Sifat](https://www.linkedin.com/in/aisifat/) (ERCOT)
  - **Mentees**
-   * Goutham Kalikrishna Reddy Kuncham, PhD Student, Ohio State University
-   * Budvin Edippuliarachchi, PhD Student, Tufts University
-   * Lang Xu, PhD Student, Ohio State University
-   * Jada Tinnin, Application Security Analyst, McDonald's
+   * [Goutham Kalikrishna Reddy Kuncham](linkedin.com/in/goutham-kuncham), PhD Student, Ohio State University
+   * [Budvin Edippuliarachchi](linkedin.com/in/budvin-chathura), PhD Student, Tufts University
+   * [Lang Xu](https://www.linkedin.com/in/lang-xu/), PhD Student, Ohio State University
+   * [Jada Tinnin](https://www.linkedin.com/in/jadattinnin/), Application Security Analyst, McDonald's
  
 <!--
 Solomon Abera Bekele
