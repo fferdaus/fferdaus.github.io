@@ -15,7 +15,7 @@ redirect_from:
 📅 **February 2023 – Present**-->
 
 * **<span style="color:darkblue">Lamar University, Beaumont, TX, USA</span>**  
-  * Assistant Professor (August 2025 – Present) in the Department of Electrical and Computer Engineering
+  * Assistant Professor (August 2025 – December 2026) in the Department of Electrical and Computer Engineering
   * Conducting research in secure, energy-efficient high-performance computing, quantum computing, AI applications in agriculture, green energy, and related areas.
 
 * **<span style="color:darkblue">Argonne National Laboratory, Lemont, IL, USA (Remote)</span>**  
