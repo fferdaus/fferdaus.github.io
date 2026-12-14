@@ -191,7 +191,7 @@ redirect_from:
          alt="Jaejun Lee"/>
     <p style="font-size: 18px; color: var(--global-text-color-light); margin-top: 8px; margin-bottom: 6px;">
       Jaejun Lee<br>
-      <span style="font-size: 16px;">(Fall 2026 ~ present)</span>
+      <span style="font-size: 16px;">(Fall 2026)</span>
     </p>
     <!-- Social links -->
     <div style="display: flex; justify-content: center; gap: 12px; margin-top: 6px;">
